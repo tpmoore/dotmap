@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  
+    <title>New Space</title>
+    
+    <style>
+    body {
+      
+      background-color:#B8A3FF
+      
+    }
+    </style>
+  
+  </head>
+  
+  <body>
+  <h1> New Space </h1>
+  <a href="https://www.desmos.com/calculator?lang=en/"> <h4> Graph </h4> </a>
+  
+  <audio>
+  <source src="" type="">
+  </audio>
+
+  </body>
+  
+  <img  src="/neocities.png" alt= "the default neocities cat. nothing yet">
+  
+  <h2>Numbers</h2>
+  
+  <ul>
+  <li>1</li>
+  <li>2</li>
+  <li>3</li>
+  </ul>
+  
+  <p> I hope this page may become something. </p>
+  
+  
+</html>
+
